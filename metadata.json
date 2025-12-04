@@ -1,0 +1,5 @@
+{
+  "name": "ProjectBudgeter",
+  "description": "A multi-company ERM/CRM platform focused on project budgeting, expense tracking, revenue tracking, fund requests, approvals, dashboards, and exports.",
+  "requestFramePermissions": []
+}
